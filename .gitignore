@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Docker devcontainer cache
+.devcontainer/
+
+# Data / large files
+extracted_frames/
+extracted_frames_983/
+converted_videos/
+converted_videos_983/
+porsce_data_983/
+porsce_data_Macan/
+
+# Archives
+*.zip
+
+# Outputs / logs
+runs/
+outputs/
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Secrets
+.env
